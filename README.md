@@ -106,7 +106,7 @@ Muitos dos meus projetos são de clientes ou ainda estão em desenvolvimento, en
 - **Visão Computacional** (trilha AI-900), Microsoft
 - **Conceitos Básicos da IA Generativa Responsável**, Microsoft
 - **Conceitos Básicos do Serviço OpenAI do Azure**, Microsoft
-- **Inteligência Artificial para Pequenos e Médios Negócios**
+- **Inteligência Artificial para Pequenos e Médios Negócios**, Microsoft
 
 ---
 
