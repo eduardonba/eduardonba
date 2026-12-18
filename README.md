@@ -4,6 +4,10 @@ Estudante de **Análise e Desenvolvimento de Sistemas**. Crio **sites que vendem
 
 Gosto de projetos com cara de agência: animação no scroll, 3D no navegador, pedido direto no WhatsApp, e tudo rápido e acessível no celular.
 
+### Atualmente
+
+Em parceria com um amigo, desenvolvo um **projeto de startup voltado à gastronomia**.
+
 ---
 
 ### O que eu faço
@@ -11,7 +15,10 @@ Gosto de projetos com cara de agência: animação no scroll, 3D no navegador, p
 - **Landing pages e sites institucionais** para restaurantes, hamburguerias, sorveterias, clínicas, escritórios, barbearias e lojas, com cardápio, filtros e carrinho que envia o pedido pelo WhatsApp
 - **Sistemas web completos**, com login, painel administrativo, banco de dados e área do cliente
 - **Experiências interativas**: modelos 3D feitos em código, narrativas no scroll e microinterações
-- **Ferramentas**: extensões de navegador para videochamadas e criadores de conteúdo
+- **Extensões de navegador**
+- **IA aplicada**: orquestração de agentes, geração de vídeos e criativos para redes sociais
+- **Infraestrutura**: VPS, tunelamento, containers e máquinas virtuais
+- **Cibersegurança**: revisão de segurança de aplicações web
 
 ### Alguns números
 
@@ -26,13 +33,13 @@ Muitos dos meus projetos são de clientes ou ainda estão em desenvolvimento, en
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | Secretaria Teológica | Gestão de cursos com secretaria, portal do aluno e diário do professor | React, TanStack Start, Supabase, Drizzle, Playwright |
-| Sala de Oração | Leitura da Bíblia, estudos, pedidos de oração e testemunhos, com painel de moderação | React, Vite, Supabase, Edge Functions |
+| Sala de Oração | Projeto próprio: leitura da Bíblia, estudos, pedidos de oração e testemunhos, com painel de moderação | React, Vite, Supabase, Edge Functions |
 | Painel de apuração | Resultados oficiais com mapa interativo | JavaScript, Vite, Netlify Functions |
 | Mapa isométrico 3D | Uma cidade inteira explorável no navegador | React, Three.js |
 | Site de ofertas | Painel com fila de aprovação e banco próprio | Next.js, PostgreSQL, Zod |
 | Jogo mobile | Ação vertical em 3D para Android | Godot 4, GDScript |
-| Extensões de Chrome | Ferramentas para videochamadas e criadores de conteúdo | JavaScript, Manifest V3 |
-| Barbearia completa | Site com agendamento e API própria | Angular, Node.js, Express |
+| Extensões de navegador | Ferramentas para o Chrome | JavaScript, Manifest V3 |
+| Barbearia | Landing page premium com formulário de agendamento | Angular, Node.js, Express |
 | Modelo 3D em código | Carro clássico modelado 100% em código, sem arquivos 3D | Three.js |
 
 ### Tecnologias
@@ -44,6 +51,7 @@ Muitos dos meus projetos são de clientes ou ainda estão em desenvolvimento, en
 ![Vue](https://img.shields.io/badge/Vue-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
 ![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxt&logoColor=00DC82)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-0C1222?style=flat-square&logo=astro&logoColor=FF5D01)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
@@ -61,24 +69,47 @@ Muitos dos meus projetos são de clientes ou ainda estão em desenvolvimento, en
 **Jogos**
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
-**Qualidade e deploy**
+**Testes**
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+**Nuvem, infraestrutura e deploy**
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![VPS](https://img.shields.io/badge/VPS_e_tunelamento-374151?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
+**IA e ferramentas**
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square&logo=qwen&logoColor=white)
+![Kimi](https://img.shields.io/badge/Kimi_K3-000000?style=flat-square&logo=kimi&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![OpenXLab](https://img.shields.io/badge/OpenXLab-1F2937?style=flat-square)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white)
 
-### Como eu trabalho
+**Design e vídeo**
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square)
 
-- **Mobile primeiro**: a maioria dos clientes chega pelo celular
-- **Testado de verdade**: testes automatizados e de ponta a ponta nos projetos maiores
-- **Acessível**: navegação por teclado e respeito a quem prefere menos movimento na tela
-- **Sem dependência desnecessária**: sites leves, que abrem rápido e custam pouco para manter
+### Certificações
+
+- **Google AI Professional Certificate**, Google
+- **Visão Geral da IA Generativa** (trilha AI-900), Microsoft
+- **Visão Computacional** (trilha AI-900), Microsoft
+- **Conceitos Básicos da IA Generativa Responsável**, Microsoft
+- **Conceitos Básicos do Serviço OpenAI do Azure**, Microsoft
+- **Inteligência Artificial para Pequenos e Médios Negócios**
 
 ---
 
-### Vamos conversar?
+### Contato
 
-Tem um projeto em mente? Abra uma [issue](https://github.com/eduardonba/eduardonba/issues) aqui no meu perfil ou veja mais trabalhos no Instagram [@edu_nb.br](https://instagram.com/edu_nb.br).
+Abra uma [issue](https://github.com/eduardonba/eduardonba/issues) aqui no meu perfil ou veja mais trabalhos no Instagram [@edu_nb.br](https://instagram.com/edu_nb.br).
