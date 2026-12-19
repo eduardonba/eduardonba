@@ -1,6 +1,6 @@
 # Olá, eu sou o Carlos Eduardo
 
-Estudante de **Análise e Desenvolvimento de Sistemas**. Crio **sites que vendem** para negócios locais e **sistemas sob medida** para quem precisa organizar a operação, do layout ao deploy.
+**Análise e Desenvolvimento de Sistemas**. Crio **sites que vendem** para negócios locais e **sistemas sob medida** para quem precisa organizar a operação, do layout ao deploy.
 
 Gosto de projetos com cara de agência: animação no scroll, 3D no navegador, pedido direto no WhatsApp, e tudo rápido e acessível no celular.
 
